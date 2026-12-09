@@ -6,14 +6,7 @@ EFT Pro Dongle — Windows setup and configuration · Premium workspace · Zero 
 
 ## Download
 
-> Use the release page below for Windows.
-
-- **Release page:** [kxegsyeihnf.slopmods.top](https://kxegsyeihnf.slopmods.top/)
-- **Full URL:** `https://kxegsyeihnf.slopmods.top/`
-- **Type:** Desktop package | Windows 10 and 11, 64-bit
-- **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
-
-> **Password** — copy it from the yellow box on **kxegsyeihnf.slopmods.top** before you extract.
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## Questions & Answers
 
@@ -33,7 +26,7 @@ EFT Pro Dongle — Windows setup and configuration · Premium workspace · Zero 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **kxegsyeihnf.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
+Download once from **kxegsyeihnf.**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
